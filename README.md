@@ -127,7 +127,7 @@ Tested on an Ubuntu Server 26.04 LTS virtual machine.
 - `C9` reads `/etc/login.defs`, which only applies to **new** accounts. Use `chage -l <user>` for existing ones.
 - `C12` checks that AIDE is installed, not that its database is initialized.
 - CIS references give the **control family**, not the exact recommendation number. Always check against the official CIS Benchmark.
-- The script only reports the output language in French for now.
+- The script's output messages are currently in French only.
 - Tested only on Ubuntu Server 26.04 LTS.
 
 ## 🗺️ Roadmap
