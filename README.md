@@ -22,7 +22,8 @@ sudo ./audit.sh
 | Avant durcissement | 7 / 14 | 57 % | 1 |
 | Après durcissement | 13 / 14 | 94 % | 0 |
 
-Captures : `screenshots/04_avant.png`, `screenshots/05_apres.png`.
+![Avant durcissement](screenshots/04_avant.png)
+![Après durcissement](screenshots/05_apres.png)
 
 Le contrôle C14 reste en échec volontairement : `net.ipv4.ip_forward=1` est requis par Docker sur cette machine (exception justifiée, documentée).
 
